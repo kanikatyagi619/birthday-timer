@@ -1,0 +1,68 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Pacifico&display=swap');
+  *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.birthdaybox{
+    padding: 60px;
+    border-radius: 1rem;
+    text-align: center;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    box-shadow:0px 0px 15px 2px #6C4FA4;
+}
+
+.birthdaybox h1{
+    font-size: 70px;
+    font-family:"Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color:#e8b98f;
+}
+
+/* hr{
+    background-color: #6C4FA4;
+    color: #6C4FA4;
+    margin: 10px 0px;
+} */
+
+ .container.birthdaybox.timer{ 
+    /* font-size: 40px;
+    margin-top: 10px;
+    font-weight: bold;
+    letter-spacing: 0px;
+    border-color: #6C6FA4;
+    border-radius: 1rem; */
+     display: -webkit-box;
+     display: -ms-flexbox;
+     display: flex;
+     -webkit-box-pack: center;
+     -ms-flex-pack: center;
+       justify-content: center;
+} 
+.container.birthdaybox.timer{
+    padding: 10px;
+}
+.birthdaybox h2 {
+    font-size: 30px;
+    font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color:#d9a677;
+}
+.birthdaybox h6{
+    color: #f5d5b3;
+}
